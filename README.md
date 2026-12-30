@@ -1,5 +1,12 @@
 # Vision Transformer Ablation Study
 
+[![Kaggle](https://img.shields.io/badge/Kaggle-Executed%20Notebook-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/namanchanana/patchwise-transformer-vision-ablation-study)
+![PyTorch](https://img.shields.io/badge/PyTorch-Vision-EE4C2C?logo=pytorch&logoColor=white)
+![CIFAR-10](https://img.shields.io/badge/Dataset-CIFAR--10-6C63FF)
+![Best Accuracy](https://img.shields.io/badge/Best%20Accuracy-73.77%25-success)
+![License](https://img.shields.io/github/license/Rishy-09/vision-transformer-ablation-study)
+![Last Commit](https://img.shields.io/github/last-commit/Rishy-09/vision-transformer-ablation-study)
+
 A controlled ablation study of positional encoding, pooling strategy, and encoder depth in a compact Vision Transformer trained on CIFAR-10.
 
 The project implements a patchwise Transformer encoder from scratch in PyTorch and evaluates how individual architectural choices affect classification performance, training efficiency, and learned attention.
