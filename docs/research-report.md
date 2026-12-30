@@ -7,13 +7,9 @@
 
 <br>
 
-**Student Name:** Naman Chanana
+Naman Chanana
 
-**Student ID:** 500119485
-
-**Branch:** AIML, 3rd Year
-
-**Batch:** 2
+AIML, 3rd Year
 
 <br>
 
@@ -76,7 +72,7 @@ Each pixel patch is linearly projected into an embedding dimension D = 256.
 
 #### **Architecture Flow Diagram**
 
-![My diagram](architecture_diagram.png)
+![My diagram](./figures/architecture_diagram.png)
 
 
 #### *4.2.1 Deep Dive: Hyperparameter Grid*
@@ -161,7 +157,7 @@ To truly understand what the model learned, we analyzed the generated attention 
 
 <center>
 
-![Attention Map Examples](./A0_full_model/attention_examples.png)
+![Attention Map Examples](../results/A0_full_model/attention_examples.png)
 
 </center>
 
@@ -171,7 +167,7 @@ To truly understand what the model learned, we analyzed the generated attention 
 
 <center>
 
-![Training and Validation Curves](./A0_full_model/accuracy_curve.png)
+![Training and Validation Curves](../results/A0_full_model/accuracy_curve.png)
 
 </center>
 
@@ -179,7 +175,7 @@ To truly understand what the model learned, we analyzed the generated attention 
 
 <center>
 
-![Loss Curves](./A0_full_model/loss_curve.png)
+![Loss Curves](../results/A0_full_model/loss_curve.png)
 
 </center>
 
@@ -187,7 +183,7 @@ To truly understand what the model learned, we analyzed the generated attention 
 
 <center>
 
-![ROC Curves](./A0_full_model/roc_curves.png)
+![ROC Curves](../results/A0_full_model/roc_curves.png)
 
 </center>
 
@@ -195,7 +191,7 @@ To truly understand what the model learned, we analyzed the generated attention 
 
 <center>
 
-![Confusion Matrix](./A0_full_model/confusion_matrix.png)
+![Confusion Matrix](../results/A0_full_model/confusion_matrix.png)
 
 </center>
 
@@ -479,6 +475,6 @@ for epoch in range(max_epochs):
             break
 ```
 
-![result1](image-1.png)
+![result1](./figures/image-1.png)
 </div>
 
