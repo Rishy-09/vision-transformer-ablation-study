@@ -1,0 +1,12 @@
+{
+  "experiment": "A0_full_model",
+  "epochs_ran": 17,
+  "best_val_loss": 1.0223143307685851,
+  "test_loss": 0.8771902845382691,
+  "test_accuracy": 0.6979,
+  "test_precision_weighted": 0.7010586463499947,
+  "test_recall_weighted": 0.6979,
+  "test_f1_weighted": 0.6954965727601945,
+  "test_roc_auc_ovr_weighted": 0.9556839611111112,
+  "train_time_sec": 2037.8100183010101
+}

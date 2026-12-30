@@ -1,0 +1,12 @@
+{
+  "experiment": "A1_no_2d_positional",
+  "epochs_ran": 18,
+  "best_val_loss": 1.1778108875274658,
+  "test_loss": 1.0302327728271485,
+  "test_accuracy": 0.6374,
+  "test_precision_weighted": 0.6425516493243856,
+  "test_recall_weighted": 0.6374,
+  "test_f1_weighted": 0.6352826760233616,
+  "test_roc_auc_ovr_weighted": 0.939265011111111,
+  "train_time_sec": 2019.5612444877625
+}

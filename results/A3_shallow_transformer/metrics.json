@@ -1,0 +1,12 @@
+{
+  "experiment": "A3_shallow_transformer",
+  "epochs_ran": 23,
+  "best_val_loss": 1.0001786602973939,
+  "test_loss": 0.801852530670166,
+  "test_accuracy": 0.7377,
+  "test_precision_weighted": 0.7445677238304049,
+  "test_recall_weighted": 0.7377,
+  "test_f1_weighted": 0.7377725783308645,
+  "test_roc_auc_ovr_weighted": 0.9621481,
+  "train_time_sec": 1452.5586943626404
+}
